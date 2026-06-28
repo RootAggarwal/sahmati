@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Environment
+.env
+
+# SQLite database
+*.db
+
+# VS Code
+.vscode/
+
+# Node
+node_modules/
+.next/
